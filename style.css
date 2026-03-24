@@ -1,0 +1,359 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  background-color: black;
+  color: white;
+  overflow: hidden;
+}
+.main {
+  display: flex;
+  height: 100vh;
+  padding: 0.5rem;
+  gap: 0.5rem;
+}
+.sidebar {
+  width: 340px;
+  border-radius: 1rem;
+  background-color: #121212;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+.main-content {
+  background-color: #121212;
+  flex: 1;
+  border-radius: 1rem;
+  overflow: auto;
+  margin-bottom: 72px;
+  padding: 2rem;
+}
+.music-player {
+  background-color: #000;
+  position: fixed;
+  bottom: 0;
+  width: calc(100% - 1rem);
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  border-top: 1px solid #282828;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.nav {
+  background-color: #181818;
+  display: flex;
+  border-radius: 1rem;
+  flex-direction: column;
+  justify-content: center;
+  height: auto;
+  padding: 0.5rem 0.75rem;
+  margin: 0.5rem;
+}
+.nav-option {
+  line-height: 40px;
+  opacity: 0.7;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+.nav-option:hover {
+  opacity: 1;
+}
+.nav-option i {
+  font-size: 1.25rem;
+}
+.nav-option a {
+  font-size: 1rem;
+  margin-left: 1rem;
+}
+
+.library {
+  background-color: #181818;
+  border-radius: 1rem;
+  height: 100%;
+  margin: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  overflow: auto;
+}
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+.lib-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.lib-option img {
+  height: 1.25rem;
+  width: 1.25rem;
+}
+.lib-option a {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.icons {
+  font-size: 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+}
+.icons i {
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+.icons i:hover {
+  opacity: 1;
+}
+.lib-box {
+  margin-top: 0.5rem;
+}
+.box {
+  height: 8rem;
+  background-color: #282828;
+  border-radius: 0.75rem;
+  margin: 0.5rem 0;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.box-p1 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}
+.box-p2 {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  margin: 0;
+}
+.badge {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 100px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 700;
+  font-size: 0.75rem;
+  margin: 0;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  width: fit-content;
+}
+.badge:hover {
+  background-color: #fff;
+  transform: scale(1.04);
+}
+
+.content-section {
+  margin-bottom: 3rem;
+}
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  margin-top: 0;
+}
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background-color: #282828;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.card:hover {
+  background-color: #333;
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(29, 185, 84, 0.3);
+}
+.card img {
+  width: 100%;
+  height: 120px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, #1db954 0%, #191414 100%);
+  display: block;
+}
+.card-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #fff;
+}
+.card-subtitle {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  margin: 0.25rem 0 0 0;
+  color: #b3b3b3;
+}
+
+.player-controls {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex: 1;
+  justify-content: center;
+}
+.player-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: all 0.2s ease;
+  padding: 0.5rem;
+}
+.player-btn:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+.player-btn.play {
+  font-size: 2.5rem;
+  opacity: 1;
+  color: #1db954;
+  transition: all 0.3s ease;
+}
+.player-btn.play:hover {
+  transform: scale(1.15);
+  color: #1ed760;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  max-width: 500px;
+}
+.progress-time {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  min-width: 35px;
+  text-align: center;
+}
+.progress-bar {
+  flex: 1;
+  height: 6px;
+  background-color: #404040;
+  border-radius: 3px;
+  cursor: pointer;
+  position: relative;
+}
+.progress-bar:hover {
+  height: 8px;
+}
+.progress-fill {
+  height: 100%;
+  background-color: #1db954;
+  border-radius: 3px;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+.volume-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 180px;
+  justify-content: flex-end;
+}
+.volume-icon {
+  font-size: 1rem;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.volume-icon:hover {
+  opacity: 1;
+  color: #1db954;
+}
+.volume-slider {
+  width: 100px;
+  height: 4px;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  background: linear-gradient(
+    to right,
+    #1db954 0%,
+    #1db954 70%,
+    #404040 70%,
+    #404040 100%
+  );
+  border-radius: 2px;
+  outline: none;
+}
+.volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+.volume-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.now-playing {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 200px;
+}
+.now-playing-info {
+  font-size: 0.875rem;
+}
+.now-playing-title {
+  margin: 0;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.now-playing-artist {
+  margin: 0;
+  opacity: 0.7;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.now-playing-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #1db954, #1ed760);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}

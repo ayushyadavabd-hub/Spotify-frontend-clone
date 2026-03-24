@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="icon" href="./assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spotify - Web Player: Music for everyone</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="sidebar">
+        <div class="nav">
+          <div class="nav-option" style="opacity: 1">
+            <i class="fa-solid fa-house"></i>
+            <a href="#">Home</a>
+          </div>
+          <div class="nav-option">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="#">Search</a>
+          </div>
+        </div>
+        <div class="library">
+          <div class="options">
+            <div class="lib-option">
+              <img src="./assets/library_icon.png" alt="Library" />
+              <a href="#">Your Library</a>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-plus"></i>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          <div class="lib-box">
+            <div class="box">
+              <p class="box-p1">Create your first playlist</p>
+              <p class="box-p2">It's easy, we'll help you</p>
+              <button class="badge">Create playlist</button>
+            </div>
+          </div>
+          <div class="lib-box">
+            <div class="box">
+              <p class="box-p1">Let's find some podcasts to follow</p>
+              <p class="box-p2">We'll keep you updated on new episodes</p>
+              <button class="badge">Browse podcasts</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-content">
+        <div class="content-section">
+          <h2 class="section-title">Featured</h2>
+          <div class="card-container">
+            <div class="card">
+              <img src="./assets/card1.jpeg" alt="Playlist 1" />
+              <p class="card-title">Summer Hits</p>
+              <p class="card-subtitle">Feel the vibes</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card2.jpeg" alt="Playlist 2" />
+              <p class="card-title">Chill Vibes</p>
+              <p class="card-subtitle">Relaxing music</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card3.jpeg" alt="Playlist 3" />
+              <p class="card-title">Party Mix</p>
+              <p class="card-subtitle">Dance all night</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card4.jpeg" alt="Playlist 4" />
+              <p class="card-title">Workout Pump</p>
+              <p class="card-subtitle">Energize yourself</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card5.jpeg" alt="Playlist 5" />
+              <p class="card-title">Focus Music</p>
+              <p class="card-subtitle">Study sessions</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card6.jpeg" alt="Playlist 6" />
+              <p class="card-title">Sleep Music</p>
+              <p class="card-subtitle">Sweet dreams</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-section">
+          <h2 class="section-title">Made For You</h2>
+          <div class="card-container">
+            <div class="card">
+              <img src="./assets/card1.jpeg" alt="Mix 1" />
+              <p class="card-title">Your Mix</p>
+              <p class="card-subtitle">Based on your likes</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card2.jpeg" alt="Mix 2" />
+              <p class="card-title">Discover</p>
+              <p class="card-subtitle">New releases</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card3.jpeg" alt="Mix 3" />
+              <p class="card-title">Weekly</p>
+              <p class="card-subtitle">Fresh picks</p>
+            </div>
+            <div class="card">
+              <img src="./assets/card4.jpeg" alt="Mix 4" />
+              <p class="card-title">Repeat</p>
+              <p class="card-subtitle">Your favorites</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="music-player">
+        <div class="now-playing">
+          <div class="now-playing-img">
+            <i class="fa-solid fa-music"></i>
+          </div>
+          <div class="now-playing-info">
+            <p class="now-playing-title">Track Name</p>
+            <p class="now-playing-artist">Artist Name</p>
+          </div>
+        </div>
+
+        <div class="player-controls">
+          <button class="player-btn" title="Shuffle">
+            <i class="fa-solid fa-shuffle"></i>
+          </button>
+          <button class="player-btn" title="Previous">
+            <i class="fa-solid fa-step-backward"></i>
+          </button>
+          <button class="player-btn play" title="Play">
+            <i class="fa-solid fa-circle-play"></i>
+          </button>
+          <button class="player-btn" title="Next">
+            <i class="fa-solid fa-step-forward"></i>
+          </button>
+          <button class="player-btn" title="Repeat">
+            <i class="fa-solid fa-repeat"></i>
+          </button>
+        </div>
+
+        <div class="progress-container">
+          <span class="progress-time">0:00</span>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+          <span class="progress-time">3:45</span>
+        </div>
+
+        <div class="volume-container">
+          <i class="volume-icon fa-solid fa-volume-high"></i>
+          <input
+            type="range"
+            class="volume-slider"
+            min="0"
+            max="100"
+            value="70"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
